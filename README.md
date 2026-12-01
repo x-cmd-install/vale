@@ -14,15 +14,15 @@ x install vale
 
 ## Code insight
 
-Total: **197,143** lines of code across **871** files in the top 5 languages.
+Total: **203,038** lines of code across **916** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Xml | 83,732 | 1,635 | 2,262 | 92 |
-| Go | 43,048 | 7,250 | 6,008 | 323 |
+| Go | 47,771 | 8,016 | 6,430 | 346 |
 | XSL | 39,008 | 2,765 | 4,311 | 81 |
-| Yaml | 20,639 | 209 | 788 | 368 |
-| Rust | 2,619 | 55 | 195 | 7 |
+| Yaml | 21,412 | 218 | 842 | 368 |
+| Json | 2,964 | 0 | 0 | 29 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **197,143** lines of code across **871** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.29.0` (2026-11-26)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 6,448 · **Forks**: 245 · **Open issues**: 893 · **Contributors**: 69
+- **Stars**: 6,454 · **Forks**: 245 · **Open issues**: 895 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 210 · **Merged PRs**: 109 · **Open PRs**: 0 · **Closed issues**: 880 · **Open issues**: 13 · **Commits**: 2296
+- **Releases**: 210 · **Merged PRs**: 109 · **Open PRs**: 0 · **Closed issues**: 881 · **Open issues**: 14 · **Commits**: 2315
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 4 | 0 | 13 | 2 | 82 |
-| last60d | 2026-10-01 | 8 | 5 | 0 | 31 | 3 | 110 |
-| 90d | 2026-09-01 | 12 | 11 | 0 | 52 | 3 | 212 |
-| last180d | 2026-06-03 | 20 | 24 | 0 | 85 | 5 | 427 |
-| 360d | 2025-12-05 | 24 | 37 | 0 | 110 | 9 | 456 |
-| last720d | 2024-12-10 | 35 | 45 | 0 | 187 | 11 | 530 |
+| 30d | 2026-11-01 | 4 | 4 | 0 | 14 | 3 | 101 |
+| last60d | 2026-10-02 | 7 | 5 | 0 | 32 | 4 | 129 |
+| 90d | 2026-09-02 | 12 | 10 | 0 | 51 | 4 | 231 |
+| last180d | 2026-06-04 | 20 | 24 | 0 | 86 | 6 | 446 |
+| 360d | 2025-12-06 | 24 | 37 | 0 | 111 | 10 | 475 |
+| last720d | 2024-12-11 | 35 | 45 | 0 | 188 | 12 | 548 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for vale lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:48:07Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:45:44Z._
