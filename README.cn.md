@@ -38,22 +38,22 @@ x install vale
 
 ## 流行度
 
-- **Star**: 6,476 · **Fork**: 247 · **开放 issue**: 896 · **贡献者**: 69
+- **Star**: 6,489 · **Fork**: 248 · **开放 issue**: 897 · **贡献者**: 69
 
 ## 累计统计
 
-- **发布数**: 211 · **已合并 PR**: 109 · **开放 PR**: 1 · **已关闭 issue**: 885 · **开放 issue**: 11 · **提交数**: 2373
+- **发布数**: 211 · **已合并 PR**: 109 · **开放 PR**: 1 · **已关闭 issue**: 885 · **开放 issue**: 12 · **提交数**: 2373
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 4 | 1 | 15 | 1 | 0 |
-| last60d | 2026-10-07 | 8 | 5 | 1 | 35 | 1 | 0 |
-| 90d | 2026-09-07 | 12 | 10 | 1 | 53 | 1 | 0 |
-| last180d | 2026-06-09 | 21 | 24 | 1 | 89 | 3 | 0 |
-| 360d | 2025-12-11 | 25 | 37 | 1 | 113 | 7 | 0 |
-| last720d | 2024-12-16 | 36 | 44 | 1 | 190 | 8 | 605 |
+| 30d | 2026-11-08 | 5 | 4 | 1 | 14 | 2 | 136 |
+| last60d | 2026-10-09 | 8 | 5 | 1 | 35 | 2 | 187 |
+| 90d | 2026-09-09 | 12 | 10 | 1 | 50 | 2 | 276 |
+| last180d | 2026-06-11 | 21 | 24 | 1 | 89 | 4 | 485 |
+| 360d | 2025-12-13 | 25 | 37 | 1 | 113 | 8 | 533 |
+| last720d | 2024-12-18 | 36 | 42 | 1 | 189 | 9 | 605 |
 
 ## Release 资产
 
@@ -91,19 +91,6 @@ x install vale
 | [vale_3.30.0_Windows_64-bit.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_64-bit.zip) | 12.5 MiB | `native/win/x64` |
 | [vale_3.30.0_Windows_arm64.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_arm64.zip) | 11.4 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/vale) 上共有 **41** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**34** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `3.29.0` | ⚠️ outdated |
-| Homebrew | `3.30.0` | ✅ latest |
-| Nix unstable | `3.28.1` | ⚠️ outdated |
-| Void | `3.13.0` | ⚠️ outdated |
-| Alpine edge | `3.25.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.17.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 vale 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vale` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -113,4 +100,4 @@ vale 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:01:45Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:41:01Z._
