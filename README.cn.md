@@ -14,14 +14,14 @@ x install vale
 
 ## 代码洞察
 
-合计: **294,962** 行代码（覆盖前 5 种语言、共 **1079** 个文件）。
+合计: **302,935** 行代码（覆盖前 5 种语言、共 **1120** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 130,518 | 13,119 | 11,904 | 514 |
+| Go | 138,140 | 14,172 | 12,643 | 554 |
 | Xml | 83,732 | 1,635 | 2,262 | 92 |
 | XSL | 39,008 | 2,765 | 4,311 | 81 |
-| Yaml | 22,548 | 223 | 925 | 368 |
+| Yaml | 22,828 | 229 | 957 | 369 |
 | Toml | 5,325 | 599 | 856 | 24 |
 
 ## 源代码
@@ -32,64 +32,64 @@ x install vale
 
 ## 发布
 
-- **最新版本**: `v3.30.0` (2026-12-05)
-- **最近提交**: 2026-12-09
+- **最新版本**: `v3.31.0` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 31 个
 
 ## 流行度
 
-- **Star**: 6,503 · **Fork**: 249 · **开放 issue**: 898 · **贡献者**: 69
+- **Star**: 6,508 · **Fork**: 249 · **开放 issue**: 901 · **贡献者**: 69
 
 ## 累计统计
 
-- **发布数**: 211 · **已合并 PR**: 109 · **开放 PR**: 1 · **已关闭 issue**: 888 · **开放 issue**: 10 · **提交数**: 2380
+- **发布数**: 212 · **已合并 PR**: 109 · **开放 PR**: 0 · **已关闭 issue**: 890 · **开放 issue**: 11 · **提交数**: 2402
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 3 | 1 | 16 | 0 | 143 |
-| last60d | 2026-10-11 | 8 | 5 | 1 | 38 | 0 | 194 |
-| 90d | 2026-09-11 | 11 | 10 | 1 | 53 | 0 | 283 |
-| last180d | 2026-06-13 | 19 | 24 | 1 | 92 | 2 | 492 |
-| 360d | 2025-12-15 | 25 | 37 | 1 | 116 | 6 | 540 |
-| last720d | 2024-12-20 | 36 | 42 | 1 | 192 | 7 | 612 |
+| 30d | 2026-11-11 | 6 | 3 | 0 | 18 | 1 | 165 |
+| last60d | 2026-10-12 | 9 | 5 | 0 | 38 | 1 | 216 |
+| 90d | 2026-09-12 | 12 | 10 | 0 | 55 | 1 | 305 |
+| last180d | 2026-06-14 | 20 | 24 | 0 | 94 | 3 | 514 |
+| 360d | 2025-12-16 | 26 | 36 | 0 | 117 | 7 | 562 |
+| last720d | 2024-12-21 | 37 | 42 | 0 | 194 | 8 | 634 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [grammar-bash.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-bash.zip) | 272.5 KiB | `other` |
-| [grammar-c.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-c.zip) | 134.7 KiB | `other` |
-| [grammar-cpp.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-cpp.zip) | 389.3 KiB | `other` |
-| [grammar-csharp.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-csharp.zip) | 650.0 KiB | `other` |
-| [grammar-css.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-css.zip) | 72.1 KiB | `other` |
-| [grammar-elixir.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-elixir.zip) | 281.6 KiB | `other` |
-| [grammar-elm.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-elm.zip) | 101.8 KiB | `other` |
-| [grammar-go.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-go.zip) | 91.7 KiB | `other` |
-| [grammar-java.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-java.zip) | 120.8 KiB | `other` |
-| [grammar-javascript.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-javascript.zip) | 109.7 KiB | `other` |
-| [grammar-julia.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-julia.zip) | 636.2 KiB | `other` |
-| [grammar-kotlin.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-kotlin.zip) | 505.4 KiB | `other` |
-| [grammar-lua.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-lua.zip) | 101.7 KiB | `other` |
-| [grammar-php.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-php.zip) | 169.7 KiB | `other` |
-| [grammar-proto.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-proto.zip) | 67.1 KiB | `other` |
-| [grammar-python.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-python.zip) | 126.0 KiB | `other` |
-| [grammar-ruby.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-ruby.zip) | 318.0 KiB | `other` |
-| [grammar-rust.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-rust.zip) | 197.6 KiB | `other` |
-| [grammar-toml.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-toml.zip) | 61.7 KiB | `other` |
-| [grammar-tsx.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-tsx.zip) | 248.8 KiB | `other` |
-| [grammar-typescript.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-typescript.zip) | 245.2 KiB | `other` |
-| [grammar-yaml.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/grammar-yaml.zip) | 87.5 KiB | `other` |
-| [vale_3.30.0_checksums.txt](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_checksums.txt) | 767 B | `other` |
-| [vale_3.30.0_Linux_64-bit.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Linux_64-bit.tar.gz) | 12.3 MiB | `native/unknown` |
-| [vale_3.30.0_Linux_arm64.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Linux_arm64.tar.gz) | 11.3 MiB | `native/linux/arm64` |
-| [vale_3.30.0_macOS_64-bit.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_macOS_64-bit.tar.gz) | 12.5 MiB | `native/darwin/x64` |
-| [vale_3.30.0_macOS_arm64.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_macOS_arm64.tar.gz) | 11.7 MiB | `native/darwin/arm64` |
-| [vale_3.30.0_wasm.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_wasm.tar.gz) | 10.4 MiB | `native/unknown` |
-| [vale_3.30.0_wasm_min.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_wasm_min.tar.gz) | 6.7 MiB | `native/unknown` |
-| [vale_3.30.0_Windows_64-bit.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_64-bit.zip) | 12.5 MiB | `native/win/x64` |
-| [vale_3.30.0_Windows_arm64.zip](https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_arm64.zip) | 11.4 MiB | `native/win/arm64` |
+| [grammar-bash.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-bash.zip) | 272.5 KiB | `other` |
+| [grammar-c.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-c.zip) | 134.7 KiB | `other` |
+| [grammar-cpp.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-cpp.zip) | 389.3 KiB | `other` |
+| [grammar-csharp.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-csharp.zip) | 650.0 KiB | `other` |
+| [grammar-css.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-css.zip) | 72.1 KiB | `other` |
+| [grammar-elixir.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-elixir.zip) | 281.6 KiB | `other` |
+| [grammar-elm.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-elm.zip) | 101.8 KiB | `other` |
+| [grammar-go.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-go.zip) | 91.7 KiB | `other` |
+| [grammar-java.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-java.zip) | 120.8 KiB | `other` |
+| [grammar-javascript.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-javascript.zip) | 109.7 KiB | `other` |
+| [grammar-julia.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-julia.zip) | 636.2 KiB | `other` |
+| [grammar-kotlin.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-kotlin.zip) | 505.4 KiB | `other` |
+| [grammar-lua.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-lua.zip) | 101.7 KiB | `other` |
+| [grammar-php.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-php.zip) | 169.7 KiB | `other` |
+| [grammar-proto.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-proto.zip) | 67.1 KiB | `other` |
+| [grammar-python.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-python.zip) | 126.0 KiB | `other` |
+| [grammar-ruby.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-ruby.zip) | 318.0 KiB | `other` |
+| [grammar-rust.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-rust.zip) | 197.6 KiB | `other` |
+| [grammar-toml.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-toml.zip) | 61.7 KiB | `other` |
+| [grammar-tsx.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-tsx.zip) | 248.8 KiB | `other` |
+| [grammar-typescript.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-typescript.zip) | 245.2 KiB | `other` |
+| [grammar-yaml.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-yaml.zip) | 87.5 KiB | `other` |
+| [vale_3.31.0_checksums.txt](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_checksums.txt) | 767 B | `other` |
+| [vale_3.31.0_Linux_64-bit.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Linux_64-bit.tar.gz) | 14.1 MiB | `native/unknown` |
+| [vale_3.31.0_Linux_arm64.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Linux_arm64.tar.gz) | 13.0 MiB | `native/linux/arm64` |
+| [vale_3.31.0_macOS_64-bit.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_macOS_64-bit.tar.gz) | 14.2 MiB | `native/darwin/x64` |
+| [vale_3.31.0_macOS_arm64.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_macOS_arm64.tar.gz) | 13.4 MiB | `native/darwin/arm64` |
+| [vale_3.31.0_wasm.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_wasm.tar.gz) | 12.0 MiB | `native/unknown` |
+| [vale_3.31.0_wasm_min.tar.gz](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_wasm_min.tar.gz) | 8.3 MiB | `native/unknown` |
+| [vale_3.31.0_Windows_64-bit.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Windows_64-bit.zip) | 14.3 MiB | `native/win/x64` |
+| [vale_3.31.0_Windows_arm64.zip](https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Windows_arm64.zip) | 13.1 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -100,4 +100,4 @@ vale 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:12:01Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T16:07:33Z._
