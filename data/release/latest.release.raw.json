@@ -33,7 +33,7 @@
   "immutable": true,
   "prerelease": false,
   "created_at": "2026-12-11T14:48:31Z",
-  "updated_at": "2026-12-11T15:30:59Z",
+  "updated_at": "2026-12-11T22:18:03Z",
   "published_at": "2026-12-11T15:27:18Z",
   "assets": [
     {
@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 279021,
       "digest": "sha256:33c0bba143c94a3c744746ae4ee9e9c24c3d0247e08bf6d9a23a1f63e5f160af",
-      "download_count": 1,
+      "download_count": 78,
       "created_at": "2026-12-11T15:22:07Z",
       "updated_at": "2026-12-11T15:22:08Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-bash.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 137922,
       "digest": "sha256:ec061ac295b6378135db0b9bcbd0c7684478f14411f6f2fc91eab5954ec8bb54",
-      "download_count": 1,
+      "download_count": 80,
       "created_at": "2026-12-11T15:22:12Z",
       "updated_at": "2026-12-11T15:22:13Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-c.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 398630,
       "digest": "sha256:693153c9dd30422cbbd51b897290da2850a2c771e13be0f8e36f8dc0a283dd86",
-      "download_count": 1,
+      "download_count": 79,
       "created_at": "2026-12-11T15:22:12Z",
       "updated_at": "2026-12-11T15:22:13Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-cpp.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 665650,
       "digest": "sha256:eb373c75dffc32e1d910cbbec4a97e89b23805e8eff5e984e9cb2680885e0943",
-      "download_count": 1,
+      "download_count": 74,
       "created_at": "2026-12-11T15:22:10Z",
       "updated_at": "2026-12-11T15:22:11Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-csharp.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 73836,
       "digest": "sha256:63748f96ea6ad212d74f3eac7333e32577bd8cc7ba958f4df4516c8a18eef5ab",
-      "download_count": 1,
+      "download_count": 462,
       "created_at": "2026-12-11T15:22:13Z",
       "updated_at": "2026-12-11T15:22:13Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-css.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 288320,
       "digest": "sha256:acbb25cce1f80e6b3a73a5a0c3a9a539ddb952c65ae658de5455196cb867d68c",
-      "download_count": 1,
+      "download_count": 22,
       "created_at": "2026-12-11T15:22:10Z",
       "updated_at": "2026-12-11T15:22:11Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-elixir.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 104214,
       "digest": "sha256:9251d64ad72576e0d3d1bd5bc2b676ec8faf387b49dbbfe2dd1a796836413185",
-      "download_count": 1,
+      "download_count": 22,
       "created_at": "2026-12-11T15:22:08Z",
       "updated_at": "2026-12-11T15:22:08Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-elm.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 93895,
       "digest": "sha256:62068cfc35e2754854cf9af35b50880cd9ea3c2e2b7db0ba911fe4a71fdafe94",
-      "download_count": 4,
+      "download_count": 563,
       "created_at": "2026-12-11T15:22:09Z",
       "updated_at": "2026-12-11T15:22:09Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-go.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 123720,
       "digest": "sha256:f83146203187d69c9614a18600c4b62ce9774555ebd8cfcdc1a3d4cc4eec96fc",
-      "download_count": 1,
+      "download_count": 82,
       "created_at": "2026-12-11T15:22:08Z",
       "updated_at": "2026-12-11T15:22:08Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-java.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 112350,
       "digest": "sha256:263a04386a0a977f09b56e74277a66ff5e93efdcd4b0014669b9e3b8423b994a",
-      "download_count": 1,
+      "download_count": 598,
       "created_at": "2026-12-11T15:22:11Z",
       "updated_at": "2026-12-11T15:22:11Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-javascript.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 651419,
       "digest": "sha256:315b9fc828d593ac7ad38d5fe5f67f1e74fefeb9d739236fc02e9ee897e68375",
-      "download_count": 1,
+      "download_count": 22,
       "created_at": "2026-12-11T15:22:08Z",
       "updated_at": "2026-12-11T15:22:08Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-julia.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 517537,
       "digest": "sha256:023e709541074450d347cfe005d944f478f68e1e2c0df996299677ed65beeb0b",
-      "download_count": 1,
+      "download_count": 77,
       "created_at": "2026-12-11T15:22:12Z",
       "updated_at": "2026-12-11T15:22:12Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-kotlin.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 104153,
       "digest": "sha256:97312805e27d88750bda10b60a808b60c7a22ebbc12bdb76f471fd1494c247fe",
-      "download_count": 1,
+      "download_count": 73,
       "created_at": "2026-12-11T15:22:09Z",
       "updated_at": "2026-12-11T15:22:09Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-lua.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 173821,
       "digest": "sha256:76af8a47823b984a96cd28bb59ee2388147f8726ea3dda2a12b06b8e96af90a2",
-      "download_count": 1,
+      "download_count": 147,
       "created_at": "2026-12-11T15:22:09Z",
       "updated_at": "2026-12-11T15:22:10Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-php.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 68674,
       "digest": "sha256:63c56aad85d4510e1b1aef036df14606260f8d5c670c02e4a7b827edaff706a5",
-      "download_count": 1,
+      "download_count": 71,
       "created_at": "2026-12-11T15:22:09Z",
       "updated_at": "2026-12-11T15:22:09Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-proto.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 128977,
       "digest": "sha256:f7475ae65ad96a2a27288ba74a94abe92959a8e005fd6b589189ae246eb52c13",
-      "download_count": 5,
+      "download_count": 541,
       "created_at": "2026-12-11T15:22:13Z",
       "updated_at": "2026-12-11T15:22:13Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-python.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 325677,
       "digest": "sha256:fde9aba79892a77b91083448509b612a2f9c6c781596843c9307cb3efc03285c",
-      "download_count": 1,
+      "download_count": 73,
       "created_at": "2026-12-11T15:22:06Z",
       "updated_at": "2026-12-11T15:22:07Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-ruby.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 202360,
       "digest": "sha256:a70bbacaf0bc3ec2e9af4c93dda0d0b86113145ce246e7f25fb8440323a66ee9",
-      "download_count": 1,
+      "download_count": 87,
       "created_at": "2026-12-11T15:22:11Z",
       "updated_at": "2026-12-11T15:22:12Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-rust.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 63173,
       "digest": "sha256:29cafcc21181cf2aa2eb8491ff2c9723c7617aabf66276a1dc51ad7d6e509a5c",
-      "download_count": 1,
+      "download_count": 31,
       "created_at": "2026-12-11T15:22:07Z",
       "updated_at": "2026-12-11T15:22:07Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-toml.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 254796,
       "digest": "sha256:4f6d355df7d3b533067fff629a9db5aa6e6c648b6f1ff6dd57fe6de894a43ee8",
-      "download_count": 1,
+      "download_count": 88,
       "created_at": "2026-12-11T15:22:10Z",
       "updated_at": "2026-12-11T15:22:11Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-tsx.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 251083,
       "digest": "sha256:40bd73affb9152449c44fbe0fbce55472d0c6f7fa5c286d31b19378728647d15",
-      "download_count": 1,
+      "download_count": 200,
       "created_at": "2026-12-11T15:22:07Z",
       "updated_at": "2026-12-11T15:22:07Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-typescript.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 89584,
       "digest": "sha256:a9efb136c254d9451d1b3c2bba3b4099e5443a213e0b1fe684f2966d7eaf2b18",
-      "download_count": 1,
+      "download_count": 161,
       "created_at": "2026-12-11T15:22:12Z",
       "updated_at": "2026-12-11T15:22:12Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/grammar-yaml.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 767,
       "digest": "sha256:44b6c40f6bc9c73fbd7db4de5017c0b3424ef12f942974a43739e71ba591e9bd",
-      "download_count": 63,
+      "download_count": 2193,
       "created_at": "2026-12-11T15:22:06Z",
       "updated_at": "2026-12-11T15:22:07Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_checksums.txt"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 14751108,
       "digest": "sha256:78a1eb4c3ba135e90867cad31d4c3833aa14fb996a1ac1c8c15b1bdadf95c407",
-      "download_count": 89,
+      "download_count": 3504,
       "created_at": "2026-12-11T15:22:03Z",
       "updated_at": "2026-12-11T15:22:04Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Linux_64-bit.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 13600244,
       "digest": "sha256:629043e627a97d05001d1a81bf5dde2b8aa338428d126b233c070273a4f61be0",
-      "download_count": 5,
+      "download_count": 91,
       "created_at": "2026-12-11T15:22:03Z",
       "updated_at": "2026-12-11T15:22:04Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Linux_arm64.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 14932961,
       "digest": "sha256:a8bd4e7a1fd1c812d07b77f96c45939b9df1d2b5230ff8ec7bf9cbafe579593e",
-      "download_count": 2,
+      "download_count": 19,
       "created_at": "2026-12-11T15:22:03Z",
       "updated_at": "2026-12-11T15:22:04Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_macOS_64-bit.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 14053986,
       "digest": "sha256:4571cb8807e5fd5e008f1ac2c57ef390c699dd73936024328383952e8fc37e20",
-      "download_count": 13,
+      "download_count": 333,
       "created_at": "2026-12-11T15:22:03Z",
       "updated_at": "2026-12-11T15:22:04Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_macOS_arm64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 12602394,
       "digest": "sha256:86c4a64f668efeda5138db36e685bed57824f8c5f918a36b4e482f36b24ad33e",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-11T15:22:05Z",
       "updated_at": "2026-12-11T15:22:06Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_wasm.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8718373,
       "digest": "sha256:682417812407fe04684a8d7f5c60c891a59407ec311476a2c49e601c255c1916",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-11T15:22:04Z",
       "updated_at": "2026-12-11T15:22:05Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_wasm_min.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 14985256,
       "digest": "sha256:414c2baf39a70fa38c326bc39bc9b34c5aa78aa2a0e1bb28750ea5ff0bbe4aba",
-      "download_count": 15,
+      "download_count": 223,
       "created_at": "2026-12-11T15:22:05Z",
       "updated_at": "2026-12-11T15:22:06Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Windows_64-bit.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 13737850,
       "digest": "sha256:521bcc94fd626ab885331c3a4ff5f2bcd219b2c5fa6b2ed7f782bdf6204f1277",
-      "download_count": 2,
+      "download_count": 16,
       "created_at": "2026-12-11T15:22:05Z",
       "updated_at": "2026-12-11T15:22:06Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.31.0/vale_3.31.0_Windows_arm64.zip"
@@ -1155,5 +1155,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/vale-cli/vale/tarball/v3.31.0",
   "zipball_url": "https://api.github.com/repos/vale-cli/vale/zipball/v3.31.0",
-  "body": "<!-- notes:start -->\n## Highlights\n\n- **[`vale mcp`](https://docs.vale.sh/guides/mcp).** Vale includes a Model Context Protocol server, so an assistant can lint what it wrote with your configuration and compile, run, and check a rule before saving it. The server is experimental.\n- **[Script setup](https://docs.vale.sh/checks/script#setup).** A `script` rule's `setup` runs once, and what it declares is there for the script on every block.\n- **[Patterns over tokens](https://docs.vale.sh/checks/script#patterns-over-tokens).** `vale.pattern` and `vale.finder` match a pattern over a list of tokens, and `vale.keep`, `vale.kept`, and `vale.needs` let the rules that read one block share their work.\n- **[Functions and modules](https://docs.vale.sh/checks/script#functions).** A script can define functions, import its style's own modules, fill a message with `args`, and offer a `fix` on each match.\n- **[Links, anchors, and definitions](https://docs.vale.sh/checks/script#links-anchors-and-definitions).** A script on `raw` reads the links a page writes, the ids they can point at, and the labels it defines, in every markup format.\n- **[Module tests](https://docs.vale.sh/topics/testing).** `vale test` runs the cases kept beside a style's module.\n- **[QDoc](https://docs.vale.sh/topics/markup#formats).** QDoc's blocks and spans are read as written, and every markup format has the same `meta` classes and layout counts.\n\n## From the blog\n\n<table>\n<tr>\n<td width=\"220\"><a href=\"https://vale.sh/blog/npm\"><img src=\"https://vale.sh/blog/og/npm.png\" alt=\"A terminal installing @vale-cli/vale as a dev dependency, then running npx vale on a docs folder, with one error reported.\" width=\"220\"></a></td>\n<td><a href=\"https://vale.sh/blog/npm\"><b>Vale is on npm</b></a><br>Each Vale release is published to npm as @vale-cli/vale: the prebuilt binary for your platform as a dev dependency, with no install script, and functions for linting from Node.</td>\n</tr>\n<tr>\n<td width=\"220\"><a href=\"https://vale.sh/blog/scripts\"><img src=\"https://vale.sh/blog/og/scripts.png\" alt=\"A rule's setup with a two-part token pattern, and the alert it raises: write 'an' before 'hour'.\" width=\"220\"></a></td>\n<td><a href=\"https://vale.sh/blog/scripts\"><b>Rules that are programs</b></a><br>Script rules in Vale v3.31.0 get a setup that runs once, patterns over tokens, the links a page writes, and modules that a style shares between its rules.</td>\n</tr>\n</table>\n\n## Packages\n\n- **[AsciiDocLint](https://github.com/vale-cli/AsciiDoc)**: Markup rules for AsciiDoc: the Asciidoctor recommended practices, and the structural checks a page in any format is held to. Add it with `Packages = AsciiDocLint`.\n- **[reStructuredText](https://github.com/vale-cli/reStructuredText)**: Markup rules for reStructuredText: the checks doc8 makes, the mistakes docutils warns about, and the conventions Sphinx projects keep. Add it with `Packages = reStructuredText`.\n- **[Harper](https://github.com/vale-cli/Harper)**: A Vale-compatible implementation of the Harper grammar checker. Add it with `Packages = Harper`.\n<!-- notes:end -->\n\n## Changelog\n\n### Features\n\n* 96031a58 feat: Give script rules a setup and a pattern finder\n* afa34d1c feat: Add an MCP server, as vale mcp\n* bfd6082f feat: Give a script the lines a definition is written on\n* 9cba633c feat: Test a style's module with vale test\n* f51757c7 feat: Give a script the page's links, anchors and definitions\n* 1dce63b7 feat: Give a script functions, imports and message args\n* cbeae114 feat: Read QDoc's \\value entries as a table (#1248)\n* fec81f37 feat: Give every format the same meta classes, counts and prose\n* 09bf4886 feat: Read QDoc blocks and spans as written\n* 8c49343b feat: Read what a block holds as each format writes it\n\n### Fixes\n\n* b46aa829 fix: Time rules with the performance counter on Windows\n* 97749b24 fix: Count a component as what holds a block in MDX\n* fdcc92a4 fix: Leave a list marker out of a table row's cells\n* 66a3da53 fix: Compare a heading's title, not what is written around it\n* bf5c527f fix: Place a block by its own words, not its images' alt text\n* 1e7727a8 fix: Read an indented reStructuredText target\n* 645886bc fix: Read a layout count a block lacks as 0\n* 99ffc940 fix: Place a block on the line its reader gives\n* 3b5502ff fix: Refuse a drive-letter path as a script import\n* a57ebbb1 fix: Count repetition's max over one run\n* 64d8931d fix: Place a match after a line that ends in a space (#1249)\n* 31425249 fix: Let a file-sized scope leave a format out\n* 4e1a504c fix: Count a table's words in a page's metrics\n* a3baed67 fix: Read an inline HTML block element in MDX as a block of its own\n* 71207161 fix: Quote the tagged nouns a non-English heading keeps capitalized\n\n<details>\n<summary>Maintenance (5)</summary>\n\n* a9efbe6d ci: Time builds over real documentation, when asked\n* d41c29c2 ci: Unpack DITA-OT with 7z on Windows\n* 2b734ca9 test: Keep the reStructuredText target test out of the wasm build\n* 1fb4a246 chore: Bump prose to v3.3.8\n* dfd903a8 test: Build the QDoc block test in the slim build\n\n</details>\n"
+  "body": "<!-- notes:start -->\n## Highlights\n\n- **[`vale mcp`](https://docs.vale.sh/guides/mcp).** Vale includes a Model Context Protocol server, so an assistant can lint what it wrote with your configuration and compile, run, and check a rule before saving it. The server is experimental.\n- **[Script setup](https://docs.vale.sh/checks/script#setup).** A `script` rule's `setup` runs once, and what it declares is there for the script on every block.\n- **[Patterns over tokens](https://docs.vale.sh/checks/script#patterns-over-tokens).** `vale.pattern` and `vale.finder` match a pattern over a list of tokens, and `vale.keep`, `vale.kept`, and `vale.needs` let the rules that read one block share their work.\n- **[Functions and modules](https://docs.vale.sh/checks/script#functions).** A script can define functions, import its style's own modules, fill a message with `args`, and offer a `fix` on each match.\n- **[Links, anchors, and definitions](https://docs.vale.sh/checks/script#links-anchors-and-definitions).** A script on `raw` reads the links a page writes, the ids they can point at, and the labels it defines, in every markup format.\n- **[Module tests](https://docs.vale.sh/topics/testing).** `vale test` runs the cases kept beside a style's module.\n- **[QDoc](https://docs.vale.sh/topics/markup#formats).** QDoc's blocks and spans are read as written, and every markup format has the same `meta` classes and layout counts.\n\n## From the blog\n\n<table>\n<tr>\n<td width=\"220\"><a href=\"https://vale.sh/blog/npm\"><img src=\"https://vale.sh/blog/og/npm.png\" alt=\"A terminal installing @vale-cli/vale as a dev dependency, then running npx vale on a docs folder, with one error reported.\" width=\"220\"></a></td>\n<td><a href=\"https://vale.sh/blog/npm\"><b>Vale is on npm</b></a><br>Each Vale release is published to npm as @vale-cli/vale: the prebuilt binary for your platform as a dev dependency, with no install script, and functions for linting from Node.</td>\n</tr>\n</table>\n\n## Packages\n\n- **[AsciiDocLint](https://github.com/vale-cli/AsciiDoc)**: Markup rules for AsciiDoc: the Asciidoctor recommended practices, and the structural checks a page in any format is held to. Add it with `Packages = AsciiDocLint`.\n- **[reStructuredText](https://github.com/vale-cli/reStructuredText)**: Markup rules for reStructuredText: the checks doc8 makes, the mistakes docutils warns about, and the conventions Sphinx projects keep. Add it with `Packages = reStructuredText`.\n- **[Harper](https://github.com/vale-cli/Harper)**: A Vale-compatible implementation of the Harper grammar checker. Add it with `Packages = Harper`.\n<!-- notes:end -->\n\n## Changelog\n\n### Features\n\n* 96031a58 feat: Give script rules a setup and a pattern finder\n* afa34d1c feat: Add an MCP server, as vale mcp\n* bfd6082f feat: Give a script the lines a definition is written on\n* 9cba633c feat: Test a style's module with vale test\n* f51757c7 feat: Give a script the page's links, anchors and definitions\n* 1dce63b7 feat: Give a script functions, imports and message args\n* cbeae114 feat: Read QDoc's \\value entries as a table (#1248)\n* fec81f37 feat: Give every format the same meta classes, counts and prose\n* 09bf4886 feat: Read QDoc blocks and spans as written\n* 8c49343b feat: Read what a block holds as each format writes it\n\n### Fixes\n\n* b46aa829 fix: Time rules with the performance counter on Windows\n* 97749b24 fix: Count a component as what holds a block in MDX\n* fdcc92a4 fix: Leave a list marker out of a table row's cells\n* 66a3da53 fix: Compare a heading's title, not what is written around it\n* bf5c527f fix: Place a block by its own words, not its images' alt text\n* 1e7727a8 fix: Read an indented reStructuredText target\n* 645886bc fix: Read a layout count a block lacks as 0\n* 99ffc940 fix: Place a block on the line its reader gives\n* 3b5502ff fix: Refuse a drive-letter path as a script import\n* a57ebbb1 fix: Count repetition's max over one run\n* 64d8931d fix: Place a match after a line that ends in a space (#1249)\n* 31425249 fix: Let a file-sized scope leave a format out\n* 4e1a504c fix: Count a table's words in a page's metrics\n* a3baed67 fix: Read an inline HTML block element in MDX as a block of its own\n* 71207161 fix: Quote the tagged nouns a non-English heading keeps capitalized\n\n<details>\n<summary>Maintenance (5)</summary>\n\n* a9efbe6d ci: Time builds over real documentation, when asked\n* d41c29c2 ci: Unpack DITA-OT with 7z on Windows\n* 2b734ca9 test: Keep the reStructuredText target test out of the wasm build\n* 1fb4a246 chore: Bump prose to v3.3.8\n* dfd903a8 test: Build the QDoc block test in the slim build\n\n</details>\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/vale-cli/vale/releases/478399985/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
