@@ -38,22 +38,22 @@ Total: **315,077** lines of code across **1170** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,559 · **Forks**: 251 · **Open issues**: 907 · **Contributors**: 70
+- **Stars**: 6,563 · **Forks**: 252 · **Open issues**: 909 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 213 · **Merged PRs**: 110 · **Open PRs**: 0 · **Closed issues**: 896 · **Open issues**: 11 · **Commits**: 2472
+- **Releases**: 213 · **Merged PRs**: 110 · **Open PRs**: 0 · **Closed issues**: 896 · **Open issues**: 13 · **Commits**: 2472
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 1 | 0 | 19 | 1 | 185 |
-| last60d | 2026-10-22 | 10 | 5 | 0 | 30 | 1 | 263 |
-| 90d | 2026-09-22 | 12 | 9 | 0 | 52 | 1 | 307 |
-| last180d | 2026-06-24 | 21 | 25 | 0 | 99 | 3 | 565 |
-| 360d | 2025-12-26 | 27 | 37 | 0 | 123 | 6 | 632 |
-| last720d | 2024-12-31 | 37 | 43 | 0 | 197 | 8 | 699 |
+| 30d | 2026-11-22 | 4 | 1 | 0 | 19 | 3 | 185 |
+| last60d | 2026-10-23 | 8 | 5 | 0 | 30 | 3 | 263 |
+| 90d | 2026-09-23 | 12 | 8 | 0 | 51 | 3 | 307 |
+| last180d | 2026-06-25 | 21 | 25 | 0 | 99 | 5 | 565 |
+| 360d | 2025-12-27 | 27 | 37 | 0 | 123 | 8 | 632 |
+| last720d | 2025-01-01 | 37 | 43 | 0 | 197 | 10 | 699 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for vale lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:59:25Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:01:46Z._
