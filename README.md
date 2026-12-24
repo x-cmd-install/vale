@@ -38,7 +38,7 @@ Total: **316,458** lines of code across **1176** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,567 · **Forks**: 252 · **Open issues**: 910 · **Contributors**: 70
+- **Stars**: 6,571 · **Forks**: 252 · **Open issues**: 910 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **316,458** lines of code across **1176** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 5 | 1 | 0 | 21 | 2 | 204 |
-| last60d | 2026-10-24 | 9 | 5 | 0 | 32 | 2 | 282 |
-| 90d | 2026-09-24 | 13 | 7 | 0 | 51 | 2 | 326 |
-| last180d | 2026-06-26 | 22 | 25 | 0 | 101 | 4 | 584 |
-| 360d | 2025-12-28 | 28 | 37 | 0 | 125 | 7 | 651 |
-| last720d | 2025-01-02 | 38 | 43 | 0 | 199 | 9 | 718 |
+| 30d | 2026-11-24 | 5 | 1 | 0 | 19 | 2 | 204 |
+| last60d | 2026-10-25 | 9 | 5 | 0 | 30 | 2 | 282 |
+| 90d | 2026-09-25 | 13 | 6 | 0 | 51 | 2 | 326 |
+| last180d | 2026-06-27 | 22 | 25 | 0 | 101 | 4 | 584 |
+| 360d | 2025-12-29 | 28 | 37 | 0 | 125 | 7 | 651 |
+| last720d | 2025-01-03 | 37 | 43 | 0 | 199 | 9 | 716 |
 
 ## Release assets
 
@@ -91,6 +91,19 @@ Total: **316,458** lines of code across **1176** files in the top 5 languages.
 | [vale_3.33.1_Windows_64-bit.zip](https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Windows_64-bit.zip) | 13.5 MiB | `native/win/x64` |
 | [vale_3.33.1_Windows_arm64.zip](https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Windows_arm64.zip) | 12.4 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **42** distros on [repology.org](https://repology.org/project/vale). **5** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `3.33.1` | ✅ latest |
+| Homebrew | `3.33.1` | ✅ latest |
+| Nix unstable | `3.30.0` | ⚠️ outdated |
+| Void | `3.13.0` | ⚠️ outdated |
+| Alpine edge | `3.25.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.32.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for vale lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vale` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +113,4 @@ Install metadata for vale lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:21:07Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:30:13Z._
