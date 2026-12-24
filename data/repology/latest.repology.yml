@@ -1,3 +1,14 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: vale
+  binname: vale
+  visiblename: vale
+  version: 3.31.0
+  origversion: 3.31.0-1
+  status: outdated
+  summary: A markup-aware linter for prose built with speed and extensibility in mind
+  licenses:
+    - MIT
 - repo: alpine_3_21
   subrepo: community
   srcname: vale
@@ -159,9 +170,9 @@
   srcname: vale
   binname: vale
   visiblename: vale
-  version: 3.29.0
-  origversion: 3.29.0-1
-  status: outdated
+  version: 3.33.1
+  origversion: 3.33.1-1
+  status: newest
   summary: A markup-aware linter for prose built with speed and extensibility in mind
   licenses:
     - MIT
@@ -177,10 +188,21 @@
     - yuanji@aur
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: vale
+  binname: vale
+  visiblename: vale
+  version: 3.32.0
+  origversion: 3.32.0-1
+  status: outdated
+  summary: A markup-aware linter for prose built with speed and extensibility in mind
+  licenses:
+    - MIT
 - repo: chocolatey
   binname: vale
   visiblename: Vale
-  version: 3.29.0
+  version: 3.32.0
   origversion: null
   status: outdated
   summary: Vale — the customizable linter for prose.
@@ -188,7 +210,7 @@
   srcname: textproc/vale
   binname: vale
   visiblename: textproc/vale
-  version: 3.29.0
+  version: 3.32.0
   origversion: null
   status: outdated
   summary: Command-line tool that brings editorial style guide to life
@@ -241,7 +263,7 @@
 - repo: homebrew
   srcname: vale
   visiblename: vale
-  version: 3.30.0
+  version: 3.33.1
   origversion: null
   status: newest
   summary: Syntax-aware linter for prose
@@ -330,39 +352,6 @@
     - Public-Domain
   categories:
     - textproc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: vale
-  binname: vale
-  visiblename: vale
-  version: 3.27.0
-  origversion: 3.27.0-1
-  status: outdated
-  summary: A markup-aware linter for prose built with speed and extensibility in mind
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: vale
-  binname: vale
-  visiblename: vale
-  version: 3.29.0
-  origversion: 3.29.0-1
-  status: outdated
-  summary: A markup-aware linter for prose built with speed and extensibility in mind
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: vale
-  binname: vale
-  visiblename: vale
-  version: 3.29.0
-  origversion: 3.29.0-1
-  status: outdated
-  summary: A markup-aware linter for prose built with speed and extensibility in mind
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: vale
   visiblename: vale
@@ -432,7 +421,7 @@
 - repo: nix_unstable
   srcname: vale
   visiblename: vale
-  version: 3.28.1
+  version: 3.30.0
   origversion: null
   status: outdated
   summary: Syntax-aware linter for prose built with speed and extensibility in mind
@@ -472,8 +461,8 @@
     - vale-debuginfo
     - vale-debugsource
   visiblename: vale
-  version: 3.17.1
-  origversion: 3.17.1-1.1
+  version: 3.32.0
+  origversion: 3.32.0-1.1
   status: outdated
   summary: CLI tool to lint text with extensible markup format support
   licenses:
@@ -484,7 +473,7 @@
   subrepo: main
   binname: vale
   visiblename: vale
-  version: 3.30.0
+  version: 3.33.1
   origversion: null
   status: newest
   licenses:
@@ -493,12 +482,24 @@
   srcname: vale
   binname: vale
   visiblename: vale
-  version: 3.30.0
+  version: 3.33.1
   origversion: null
   status: newest
   summary: A syntax-aware linter for prose built with speed and extensibility in mind
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: vale-git
+  binname: vale-git
+  visiblename: vale-git
+  version: 3.7.1.r0.g871dafd1
+  origversion: 3.7.1.r0.g871dafd1-1
+  status: rolling
+  summary: A syntax-aware linter for prose built with speed and extensibility in mind.
+  maintainers:
+    - yuanji@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: vale
@@ -510,5 +511,16 @@
   summary: Natural language linter
   maintainers:
     - pangolin@vivaldi.net
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: vale
+  binname: vale
+  visiblename: vale
+  version: 3.33.1
+  origversion: 3.33.1-1
+  status: newest
+  summary: A markup-aware linter for prose built with speed and extensibility in mind
   licenses:
     - MIT
