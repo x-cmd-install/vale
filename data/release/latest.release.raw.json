@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 279021,
       "digest": "sha256:e27a1980fcf58b6dc847b45bfacd7b0c25efa3e9c4e1d4d5a32832eee7ee2c23",
-      "download_count": 34,
+      "download_count": 237,
       "created_at": "2026-12-22T22:00:29Z",
       "updated_at": "2026-12-22T22:00:29Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-bash.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 137922,
       "digest": "sha256:a7c894af9c4cd2e32e611f7c7931f6eb09d14c8ec6df53fb18fc80b6f46e18c7",
-      "download_count": 117,
+      "download_count": 352,
       "created_at": "2026-12-22T22:00:33Z",
       "updated_at": "2026-12-22T22:00:34Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-c.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 398630,
       "digest": "sha256:e344da2349c134f39b35bdaeb66e48ac2fcdc6d4778b0655f35e160cd8104542",
-      "download_count": 161,
+      "download_count": 577,
       "created_at": "2026-12-22T22:00:31Z",
       "updated_at": "2026-12-22T22:00:32Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-cpp.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 665650,
       "digest": "sha256:e80002ea09782b76743bad0806dfb27b17e7e379b0f5719463cb42672d389074",
-      "download_count": 76,
+      "download_count": 432,
       "created_at": "2026-12-22T22:00:31Z",
       "updated_at": "2026-12-22T22:00:32Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-csharp.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 73836,
       "digest": "sha256:71e498eba24f39e05bbe064b5ff9cc2bae6e894c4741888f6e12565f11cd001a",
-      "download_count": 85,
+      "download_count": 604,
       "created_at": "2026-12-22T22:00:28Z",
       "updated_at": "2026-12-22T22:00:28Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-css.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 288320,
       "digest": "sha256:40b4bdf013206e230b1d664efaa3087e5f6aad045c720059b7903d98d0a9e327",
-      "download_count": 28,
+      "download_count": 246,
       "created_at": "2026-12-22T22:00:31Z",
       "updated_at": "2026-12-22T22:00:32Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-elixir.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 104214,
       "digest": "sha256:81ad582cc69a0b9f700fef2b2cb1edfa653be6fc95f224f6e94560bc1f918330",
-      "download_count": 26,
+      "download_count": 224,
       "created_at": "2026-12-22T22:00:28Z",
       "updated_at": "2026-12-22T22:00:28Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-elm.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 93895,
       "digest": "sha256:8ae9e2cd73c44d26ba35f5977895a9adda2ac2f3524838426fe4e141a21bcf80",
-      "download_count": 162,
+      "download_count": 478,
       "created_at": "2026-12-22T22:00:29Z",
       "updated_at": "2026-12-22T22:00:29Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-go.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 123720,
       "digest": "sha256:885c9313d00b09f4c570c04d0615ff0764d56fe71c009ff056313f94eee3e924",
-      "download_count": 71,
+      "download_count": 306,
       "created_at": "2026-12-22T22:00:32Z",
       "updated_at": "2026-12-22T22:00:32Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-java.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 112350,
       "digest": "sha256:8ba8837b154b3e77b13d9c946e18974056a18fe8aa391becc3c0076b7d9de8f1",
-      "download_count": 324,
+      "download_count": 878,
       "created_at": "2026-12-22T22:00:32Z",
       "updated_at": "2026-12-22T22:00:33Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-javascript.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 651419,
       "digest": "sha256:0691b0e87901ab279a85984535a40b769135d4cb98430ce92f9748c467f7a970",
-      "download_count": 28,
+      "download_count": 225,
       "created_at": "2026-12-22T22:00:30Z",
       "updated_at": "2026-12-22T22:00:30Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-julia.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 517537,
       "digest": "sha256:aeea536db307ae0dfddb011946fa2e719327f6bc3e8fd82b8382bea5ad4ffc0f",
-      "download_count": 55,
+      "download_count": 274,
       "created_at": "2026-12-22T22:00:30Z",
       "updated_at": "2026-12-22T22:00:31Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-kotlin.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 104153,
       "digest": "sha256:a307711a01e1040e8e464628e098c7a706825c31e60dcb0efb5069e8ca961c21",
-      "download_count": 60,
+      "download_count": 417,
       "created_at": "2026-12-22T22:00:28Z",
       "updated_at": "2026-12-22T22:00:28Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-lua.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 173821,
       "digest": "sha256:f1b8c44572961822c55788be276e836557f2123582e5d58139e4ab0e92a20fad",
-      "download_count": 129,
+      "download_count": 334,
       "created_at": "2026-12-22T22:00:27Z",
       "updated_at": "2026-12-22T22:00:27Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-php.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 68674,
       "digest": "sha256:14e6907b30dae3d5e5b597bd9c452b70dd96a0626b35cd3e2686198afca41d62",
-      "download_count": 28,
+      "download_count": 261,
       "created_at": "2026-12-22T22:00:28Z",
       "updated_at": "2026-12-22T22:00:28Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-proto.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 128977,
       "digest": "sha256:c3bbfef28f707117c5abd7aee21fa5884db408714fd367d94d205bc25f55d522",
-      "download_count": 228,
+      "download_count": 816,
       "created_at": "2026-12-22T22:00:29Z",
       "updated_at": "2026-12-22T22:00:29Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-python.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 325677,
       "digest": "sha256:0dd841cd2e05f1d340dc967a17bfeba639cff4d1f530e215338ed341a9dc9f38",
-      "download_count": 55,
+      "download_count": 295,
       "created_at": "2026-12-22T22:00:32Z",
       "updated_at": "2026-12-22T22:00:33Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-ruby.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 202360,
       "digest": "sha256:d98df48dd87ab4359c13b2894f22a0a11a4ecf1504955aca1b250272062f83df",
-      "download_count": 146,
+      "download_count": 496,
       "created_at": "2026-12-22T22:00:30Z",
       "updated_at": "2026-12-22T22:00:30Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-rust.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 63173,
       "digest": "sha256:e06ad3403f1a520b16fab8fd2d37c9467530cd80c3689c67bad15e1df1b39b9c",
-      "download_count": 56,
+      "download_count": 357,
       "created_at": "2026-12-22T22:00:32Z",
       "updated_at": "2026-12-22T22:00:33Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-toml.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 254796,
       "digest": "sha256:9713dbbb5653fc0025a37b71f67f454c8762e74e45282e3e35ddc59f366b6f68",
-      "download_count": 139,
+      "download_count": 542,
       "created_at": "2026-12-22T22:00:29Z",
       "updated_at": "2026-12-22T22:00:29Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-tsx.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 251083,
       "digest": "sha256:dc09af254cdd02ae75cb56b9515e65ad897cb7a1aff3bee2fde16a2d9a443a61",
-      "download_count": 432,
+      "download_count": 1009,
       "created_at": "2026-12-22T22:00:30Z",
       "updated_at": "2026-12-22T22:00:31Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-typescript.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 89584,
       "digest": "sha256:3d9cb26e7b4417b592e37d8b4f92290631e447d11ead801081d53d4d8e12f4f1",
-      "download_count": 226,
+      "download_count": 680,
       "created_at": "2026-12-22T22:00:33Z",
       "updated_at": "2026-12-22T22:00:33Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/grammar-yaml.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2604,
       "digest": "sha256:0e6e8133349d0d11d9d8094e79c3e853818cb083c6dfcd2ddfff640e83dde995",
-      "download_count": 3967,
+      "download_count": 6903,
       "created_at": "2026-12-22T22:00:26Z",
       "updated_at": "2026-12-22T22:00:27Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_checksums.txt"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 13979977,
       "digest": "sha256:72ea3b5b3fd73a06c036e30327feba0d0f90b76bb0921164be389f3feeea6bf1",
-      "download_count": 5491,
+      "download_count": 10098,
       "created_at": "2026-12-22T22:00:23Z",
       "updated_at": "2026-12-22T22:00:24Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Linux_64-bit.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 12888775,
       "digest": "sha256:5b1f5264c0062dbeda43b1e8ed05d7217089082c1789117652f5804775eb0e7b",
-      "download_count": 236,
+      "download_count": 496,
       "created_at": "2026-12-22T22:00:25Z",
       "updated_at": "2026-12-22T22:00:26Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Linux_arm64.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 14152790,
       "digest": "sha256:c82f9397090f03bb37576cca4230a83a993921df443622169518501cc5d83b4d",
-      "download_count": 51,
+      "download_count": 78,
       "created_at": "2026-12-22T22:00:23Z",
       "updated_at": "2026-12-22T22:00:25Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_macOS_64-bit.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 13307987,
       "digest": "sha256:1fb26df729afdce1c932b22bcbaea08bedbec8d81d45dbf7760ffe371f8366c8",
-      "download_count": 304,
+      "download_count": 553,
       "created_at": "2026-12-22T22:00:26Z",
       "updated_at": "2026-12-22T22:00:27Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_macOS_arm64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 12041304,
       "digest": "sha256:7848320d09e607e0fd93e6775238c41c10c04bef5a379a43780391b9810d3294",
-      "download_count": 101,
+      "download_count": 118,
       "created_at": "2026-12-22T22:00:26Z",
       "updated_at": "2026-12-22T22:00:27Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_wasm.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8398077,
       "digest": "sha256:89c4de5dad6156f2fb8080237ee4b81727a9dabe613adbd321495fcb76bacbf7",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-22T22:00:25Z",
       "updated_at": "2026-12-22T22:00:26Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_wasm_min.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 14202993,
       "digest": "sha256:ba70a64e565e384a9dd7a6c9089a0fb1dd0081c5bf312b1dcf9dfaacd63b5c50",
-      "download_count": 463,
+      "download_count": 796,
       "created_at": "2026-12-22T22:00:23Z",
       "updated_at": "2026-12-22T22:00:26Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Windows_64-bit.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 13019351,
       "digest": "sha256:d9f972101e842a38edce1ef903c910738b5278e2e9ede6f0abb6d74712cb029f",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-22T22:00:23Z",
       "updated_at": "2026-12-22T22:00:24Z",
       "browser_download_url": "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Windows_arm64.zip"
