@@ -48,12 +48,12 @@ x install vale
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 5 | 1 | 1 | 16 | 2 | 212 |
-| last60d | 2026-10-28 | 10 | 5 | 1 | 30 | 2 | 290 |
-| 90d | 2026-09-28 | 13 | 6 | 1 | 51 | 2 | 334 |
-| last180d | 2026-06-30 | 23 | 25 | 1 | 99 | 4 | 592 |
-| 360d | 2026-01-01 | 29 | 37 | 1 | 125 | 7 | 659 |
-| last720d | 2025-01-06 | 38 | 42 | 1 | 199 | 9 | 724 |
+| 30d | 2026-11-28 | 5 | 1 | 1 | 16 | 2 | 177 |
+| last60d | 2026-10-29 | 10 | 5 | 1 | 30 | 2 | 285 |
+| 90d | 2026-09-29 | 13 | 6 | 1 | 50 | 2 | 313 |
+| last180d | 2026-07-01 | 23 | 24 | 1 | 99 | 4 | 591 |
+| 360d | 2026-01-02 | 29 | 37 | 1 | 125 | 7 | 659 |
+| last720d | 2025-01-07 | 38 | 42 | 1 | 199 | 9 | 724 |
 
 ## Release 资产
 
@@ -91,19 +91,6 @@ x install vale
 | [vale_3.33.2_Windows_64-bit.zip](https://github.com/vale-cli/vale/releases/download/v3.33.2/vale_3.33.2_Windows_64-bit.zip) | 13.6 MiB | `native/win/x64` |
 | [vale_3.33.2_Windows_arm64.zip](https://github.com/vale-cli/vale/releases/download/v3.33.2/vale_3.33.2_Windows_arm64.zip) | 12.4 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/vale) 上共有 **42** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**33** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `3.33.2` | ✅ latest |
-| Homebrew | `3.33.2` | ✅ latest |
-| Nix unstable | `3.30.0` | ⚠️ outdated |
-| Void | `3.13.0` | ⚠️ outdated |
-| Alpine edge | `3.25.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.32.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 vale 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vale` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -113,4 +100,4 @@ vale 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:09:36Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:06:24Z._
